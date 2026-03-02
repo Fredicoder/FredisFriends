@@ -1,0 +1,239 @@
+/*main*/
+
+body {
+    background-color: #1e1e1e;
+}
+
+
+
+
+
+
+
+
+/*design übersichtsleiste*/
+
+
+
+.menu {
+    flex-wrap: wrap;
+    background-color: rgba(20, 20, 20, 0.95);
+    overflow: hidden;
+    width: 100%;
+    border-radius:14px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+    margin-bottom: 32px;
+    background-image: linear-gradient(to left,#25eafc,#d11515);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.menu a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 22px;
+    text-decoration: none;
+    font-size: 110%;
+    font-family: "Oswald", sans-serif;
+    border-radius: 0 0 5px 5px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.menu a:hover {
+    background-color: #fbd53d;
+    color: #23272a;
+	border-radius: 10px;
+}
+
+.menu img {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}
+
+.menu h1 {
+    color: white;
+    font-family: "Oswald", sans-serif;
+    font-size: 150%;
+    margin: 0;
+    padding: 0 20px;
+}
+
+
+
+
+/*Design Boxen*/
+.design_default {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #303030;
+    color: #ffffff;
+    padding: 32px 40px;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.25);
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+.design_default h1 {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #ffffff;
+    letter-spacing: 2px;
+}
+
+.design_default a {
+    color: #ffffff;
+}
+
+.design_default a:hover {
+	color: #ffffff;
+}
+.design_default ol {
+    padding-left: 22px;
+}
+
+.design_default li {
+    margin-bottom: 14px;
+    font-size: 1.1em;
+    line-height: 1.6;
+    border-left: 4px solid #ffffff;
+    padding-left: 12px;
+    background: rgba(255,255,255,0.03);
+    border-radius: 4px;
+}
+
+.design_default_button {
+    display: inline-block;
+    background: #ffffff;
+    color: #23272a !important;
+    padding: 5px 16px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s, color 0.2s;
+    margin-top: 10px;
+}
+
+.design_default_button:hover {
+    background: rgb(185, 185, 185);
+    color: #fff !important;
+}
+
+
+
+
+/*Design Boxen Farben*/
+
+
+
+/*Design Box start*/
+
+
+.box_start {
+    background: #f0f8ff;
+    color: #000000;
+}
+
+
+
+/*Design Box Mods*/
+.box-mods {
+    color: #c084fc !important;
+}
+.box-mods h1 {
+    color: #c084fc;
+}
+.box-mods li {
+    border-left: 4px solid #c084fc;
+}
+.box-mods a {
+    color: #c084fc;
+}
+.box-mods a:hover {
+    color: #a06dd6;
+}
+.box-mods_button {
+    display: inline-block;
+    background: #c084fc !important;
+    color: #ffffff !important;
+    padding: 12px 32px !important;
+    border-radius: 8px;
+    font-size: 1.1em;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s, color 0.2s;
+    margin-top: 10px;
+}
+.box-mods_button:hover {
+    background: #c1a6dd;
+    color: #000000 !important;
+}
+
+
+
+/*Design Box Regeln*/
+.box-regeln {
+    color: #25eafc;
+}
+.box-regeln h1 {
+    color: #25eafc;
+}
+.box-regeln li {
+    border-left: 4px solid #25eafc;
+}
+.box-regeln a {
+    color: #25eafc;
+}
+.box-regeln a:hover {
+    color: #1ab8d6;
+}
+.box-regeln_rot {
+    color: #ff0000;
+    font-size: 20px !important;
+}
+
+
+
+/*Design Box Phasen*/
+.box-phasen {
+    color: #84fca6 !important;
+}
+.box-phasen h1 {
+    color: #84fca6;
+}
+.box-phasen li {
+    border-left: 4px solid #84fca6;
+}
+.box-phasen a {
+    color: #84fca6;
+}
+.box-phasen a:hover {
+    color: #84fca6;
+}
+.box-phasen_button {
+    display: block;
+    background: #84fca6 !important;
+    color: #ffffff !important;
+    padding: 10px 64px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s, color 0.2s;
+    margin-top: 10px;
+    text-align:  center;
+
+}
+.box-phasen_button:hover {
+    background: #b5ffca;
+    color: #000000 !important;
+}
+.box-phasen_klein {
+    font-size: 14px !important;
+    padding: 6px 12px !important;
+    border-radius: 6px !important;
+    margin-top: 6px !important;
+}
+

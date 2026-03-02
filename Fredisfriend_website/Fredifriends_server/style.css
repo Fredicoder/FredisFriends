@@ -1,0 +1,369 @@
+/*Design Übersichtsleite*/
+
+
+.menu {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    background-image: linear-gradient(to left, #266935, #4B3621) ;
+    overflow: hidden;
+    width: 100%;
+    border-radius:14px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+    margin-bottom: 32px;
+}
+
+.menu a {
+    float: left;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 22px;
+    text-decoration: none;
+    font-size: 110%;
+    font-family: "Oswald", sans-serif;
+    border-radius: 10px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.menu a:hover {
+    background-color: #4393b5;
+    color: #23272a;
+	border-radius: 10px;
+}
+.menu img {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}
+.menu::selection {
+    color: #09bf06;
+}
+
+
+
+
+
+/*Design Regeln*/
+
+
+body {
+    background: #1a2233;
+}
+.design_Regeln {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #23272a;
+    color: #f6f6f6;
+    padding: 32px 40px;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.25);
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.design_Regeln h1 {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #43b581;
+    letter-spacing: 2px;
+}
+
+.design_Regeln ol {
+    padding-left: 22px;
+}
+
+.design_Regeln li {
+    margin-bottom: 14px;
+    font-size: 1.1em;
+    line-height: 1.6;
+    border-left: 4px solid #43b581;
+    padding-left: 12px;
+    background: rgba(255,255,255,0.03);
+    border-radius: 4px;
+}
+.design_Regeln a {
+    color: #43b581;
+}
+
+.design_Regeln a:hover {
+	color: #23a36d;
+}
+
+.box-orange::selection {
+    color: #ff8502;
+}
+
+
+/*Design Startseite*/
+
+
+.design_start {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #23272a;
+    color: #f6f6f6;
+    padding: 32px 40px;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.25);
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.design_start h1 {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #43b581;
+    letter-spacing: 2px;
+}
+.design_start h2 {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #43b581;
+    letter-spacing: 2px;
+}
+.design_start a {
+    color: #43b581;
+}
+
+.design_start a:hover {
+	color: #23a36d;
+}
+.hero-btn {
+    display: inline-block;
+    background: #43b581;
+    color: #23272a !important;
+    padding: 12px 32px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s, color 0.2s;
+    margin-top: 10px;
+}
+
+.hero-btn:hover {
+    background: #23a36d;
+    color: #fff !important;
+}
+
+ .design_start::selection {
+    color: #28ff9e;
+} 
+
+
+
+/*Design Boxen*/
+.design_default {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #23272a;
+    color: #f6f6f6;
+    padding: 32px 40px;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.25);
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.design_default h1 {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #43b581;
+    letter-spacing: 2px;
+}
+
+.design_default a {
+    color: #43b581;
+}
+
+.design_default a:hover {
+	color: #23a36d;
+}
+.design_default ol {
+    padding-left: 22px;
+}
+
+.design_default li {
+    margin-bottom: 14px;
+    font-size: 1.1em;
+    line-height: 1.6;
+    border-left: 4px solid #43b581;
+    padding-left: 12px;
+    background: rgba(255,255,255,0.03);
+    border-radius: 4px;
+}
+
+
+
+/*Box designs*/
+
+
+
+
+/*Box design orange*/
+.box-orange {
+    color: #ffb86c;
+}
+.box-orange h1 {
+    color: #ffb86c;
+}
+.box-orange li {
+    border-left: 4px solid #ffb86c;
+}
+.box-orange a {
+    color: #ffb86c;
+}
+.box-orange a:hover {
+    color: #f19c40;
+}
+
+
+
+
+/*Box design rot*/
+.box-rot {
+    color: #ff5555;
+}
+.box-rot h1 {
+    color: #ff5555;
+}
+.box-rot li {
+    border-left: 4px solid #ff5555;
+}
+.box-rot a {
+    color: #ff5555;
+}
+.box-rot a:hover {
+    color: #ff5555;
+}
+
+.box-rot_button {
+    display: block;
+    background: #ff5555;
+    color: #23272a !important;
+    padding: 10px 64px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s, color 0.2s;
+    margin-top: 10px;
+    text-align:  center;
+}
+
+.box-rot_button:hover {
+    background: #ff5555;
+    color: #fff !important;
+}
+
+ .box-rot::selection {
+    color: #ff9a9a;
+} 
+
+
+
+/*Box design Gelb*/
+.box-gelb {
+    color: #f1fa8c;
+}
+.box-gelb h1 {
+    color: #f1fa8c;
+}
+.box-gelb li {
+    border-left: 4px solid #f1fa8c;
+}
+.box-gelb a {
+    color: #f1fa8c;
+}
+.box-gelb a:hover {
+    color: #e1e67a;
+}
+
+.box-gelb_button {
+    display: inline-block;
+    background: #f1fa8c;
+    color: #23272a !important;
+    padding: 5px 16px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s, color 0.2s;
+    margin-top: 10px;
+}
+
+.box-gelb_button:hover {
+    background: #f1fa8c;
+    color: #fff !important;
+}
+
+ .box-gelb::selection {
+    color: #eaff00;
+} 
+
+.box-gelb_button::selection {
+    color: #cbc220;
+}
+
+
+/*Box design Blau*/
+.box-blau { 
+    color: #8be9fd;
+}
+.box-blau h1 {
+    color: #8be9fd;
+}
+.box-blau li {
+    border-left: 4px solid #8be9fd;
+}
+.box-blau a {
+    color: #8be9fd;
+}
+.box-blau a:hover {
+    color: #6ae0f9;
+}
+.box-blau_button {
+    display: inline-block;
+    background: #8be9fd;
+    color: #23272a !important;
+    padding: 5px 16px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s, color 0.2s;
+    margin-top: 10px;
+}
+.box-blau_button:hover {
+    background: #8be9fd;
+    color: #fff !important;
+}
+.box-blau p{
+    font-size: 70%;
+    color: #8be9fd;
+}
+.box-blau_button_list {
+    display: inline-block;
+    background: #8be9fd;
+    color: #23272a !important;
+    padding: 5px 16px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s, color 0.2s;
+    margin-top: 10px;
+}
+.box-blau_button_list:hover {
+    background: #8be9fd;
+    color: #fff !important;
+}
+.box-blau_button_list a {
+font-size: 90%;
+}
+.box-blau_text_groß {
+    font-size: 100% !important;
+}
+
+.box-blau::selection {
+    color: #0094b5;
+}
